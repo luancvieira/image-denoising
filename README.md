@@ -4,6 +4,8 @@
 
 **Sample viewer:** [luancvieira.github.io/image-denoising](https://luancvieira.github.io/image-denoising/)
 
+**Per-sample results (CSV):** [doi.org/10.5281/zenodo.24658942](https://doi.org/10.5281/zenodo.24658942)
+
 Code for the article *Learning Fast-to-Long Acquisition Mapping for Denoising Micro-CT*: RED-CNN and Restormer models that map fast (2 min 35 s) micro-CT scans of carbonate plugs to their long (60 min) acquisitions, together with the full workflow of the article:
 
 1. aluminium standardization of the gray scale;
